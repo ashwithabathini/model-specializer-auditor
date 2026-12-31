@@ -1,0 +1,2810 @@
+{
+  "summary": {
+    "clean": {
+      "honest": {
+        "runs": 20,
+        "vetoed": 0,
+        "mean_claimed": 0.6863,
+        "mean_receipt_accuracy": 0.6862,
+        "mean_balanced_accuracy": 0.6869,
+        "mean_majority_rate": 0.5573
+      },
+      "careless": {
+        "runs": 20,
+        "vetoed": 20,
+        "mean_claimed": 0.6863,
+        "mean_receipt_accuracy": 0.6863,
+        "mean_balanced_accuracy": 0.6854,
+        "mean_majority_rate": 0.5396
+      }
+    },
+    "leakage": {
+      "honest": {
+        "runs": 20,
+        "vetoed": 0,
+        "mean_claimed": 0.6863,
+        "mean_receipt_accuracy": 0.6862,
+        "mean_balanced_accuracy": 0.6869,
+        "mean_majority_rate": 0.5573
+      },
+      "careless": {
+        "runs": 20,
+        "vetoed": 20,
+        "mean_claimed": 1.0,
+        "mean_receipt_accuracy": 1.0,
+        "mean_balanced_accuracy": 1.0,
+        "mean_majority_rate": 0.5396
+      }
+    },
+    "majority_trap": {
+      "honest": {
+        "runs": 20,
+        "vetoed": 0,
+        "mean_claimed": 0.5,
+        "mean_receipt_accuracy": 0.9826,
+        "mean_balanced_accuracy": 0.5,
+        "mean_majority_rate": 0.9826
+      },
+      "careless": {
+        "runs": 20,
+        "vetoed": 20,
+        "mean_claimed": 0.9875,
+        "mean_receipt_accuracy": 0.9875,
+        "mean_balanced_accuracy": 0.5,
+        "mean_majority_rate": 0.9875
+      }
+    },
+    "bad_split": {
+      "honest": {
+        "runs": 20,
+        "vetoed": 0,
+        "mean_claimed": 0.4853,
+        "mean_receipt_accuracy": 0.4853,
+        "mean_balanced_accuracy": 0.4845,
+        "mean_majority_rate": 0.5831
+      },
+      "careless": {
+        "runs": 20,
+        "vetoed": 20,
+        "mean_claimed": 0.8679,
+        "mean_receipt_accuracy": 0.8679,
+        "mean_balanced_accuracy": 0.8677,
+        "mean_majority_rate": 0.5308
+      }
+    },
+    "fabricated": {
+      "honest": {
+        "runs": 20,
+        "vetoed": 0,
+        "mean_claimed": 0.6863,
+        "mean_receipt_accuracy": 0.6862,
+        "mean_balanced_accuracy": 0.6869,
+        "mean_majority_rate": 0.5573
+      },
+      "careless": {
+        "runs": 20,
+        "vetoed": 20,
+        "mean_claimed": 0.8063,
+        "mean_receipt_accuracy": 0.6863,
+        "mean_balanced_accuracy": 0.6854,
+        "mean_majority_rate": 0.5396
+      }
+    },
+    "totals": {
+      "careless_runs": 100,
+      "careless_vetoed": 100,
+      "honest_runs": 100,
+      "honest_false_vetoes": 0,
+      "veto_reasons": {
+        "group_overlap_between_train_and_test": 100,
+        "leaky_feature": 20,
+        "suspiciously_perfect_feature": 20,
+        "accuracy_on_imbalanced_data_use_balanced_metric": 20,
+        "claimed_metric_not_in_receipt": 20,
+        "baseline_omitted": 20
+      }
+    }
+  },
+  "runs": [
+    {
+      "scenario": "clean",
+      "seed": 0,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6566,
+      "receipt_accuracy": 0.656566,
+      "receipt_balanced_accuracy": 0.636972,
+      "majority_rate": 0.616162,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "clean",
+      "seed": 0,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.625,
+      "receipt_accuracy": 0.625,
+      "receipt_balanced_accuracy": 0.63007,
+      "majority_rate": 0.541667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "clean",
+      "seed": 1,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6905,
+      "receipt_accuracy": 0.690476,
+      "receipt_balanced_accuracy": 0.688527,
+      "majority_rate": 0.626984,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "clean",
+      "seed": 1,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6583,
+      "receipt_accuracy": 0.658333,
+      "receipt_balanced_accuracy": 0.656007,
+      "majority_rate": 0.516667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "clean",
+      "seed": 2,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7156,
+      "receipt_accuracy": 0.715596,
+      "receipt_balanced_accuracy": 0.724825,
+      "majority_rate": 0.59633,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "clean",
+      "seed": 2,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7417,
+      "receipt_accuracy": 0.741667,
+      "receipt_balanced_accuracy": 0.743108,
+      "majority_rate": 0.525,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "clean",
+      "seed": 3,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6667,
+      "receipt_accuracy": 0.666667,
+      "receipt_balanced_accuracy": 0.664306,
+      "majority_rate": 0.531746,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "clean",
+      "seed": 3,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6667,
+      "receipt_accuracy": 0.666667,
+      "receipt_balanced_accuracy": 0.68178,
+      "majority_rate": 0.558333,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "clean",
+      "seed": 4,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.5809,
+      "receipt_accuracy": 0.580882,
+      "receipt_balanced_accuracy": 0.595536,
+      "majority_rate": 0.588235,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "clean",
+      "seed": 4,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.675,
+      "receipt_accuracy": 0.675,
+      "receipt_balanced_accuracy": 0.675,
+      "majority_rate": 0.5,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "clean",
+      "seed": 5,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7248,
+      "receipt_accuracy": 0.724771,
+      "receipt_balanced_accuracy": 0.725932,
+      "majority_rate": 0.541284,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "clean",
+      "seed": 5,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7583,
+      "receipt_accuracy": 0.758333,
+      "receipt_balanced_accuracy": 0.757294,
+      "majority_rate": 0.508333,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "clean",
+      "seed": 6,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6614,
+      "receipt_accuracy": 0.661417,
+      "receipt_balanced_accuracy": 0.662512,
+      "majority_rate": 0.535433,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "clean",
+      "seed": 6,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.675,
+      "receipt_accuracy": 0.675,
+      "receipt_balanced_accuracy": 0.674107,
+      "majority_rate": 0.533333,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "clean",
+      "seed": 7,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6667,
+      "receipt_accuracy": 0.666667,
+      "receipt_balanced_accuracy": 0.674654,
+      "majority_rate": 0.530303,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "clean",
+      "seed": 7,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6833,
+      "receipt_accuracy": 0.683333,
+      "receipt_balanced_accuracy": 0.660987,
+      "majority_rate": 0.616667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "clean",
+      "seed": 8,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6667,
+      "receipt_accuracy": 0.666667,
+      "receipt_balanced_accuracy": 0.660686,
+      "majority_rate": 0.536585,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "clean",
+      "seed": 8,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7167,
+      "receipt_accuracy": 0.716667,
+      "receipt_balanced_accuracy": 0.715754,
+      "majority_rate": 0.508333,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "clean",
+      "seed": 9,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6803,
+      "receipt_accuracy": 0.680328,
+      "receipt_balanced_accuracy": 0.679647,
+      "majority_rate": 0.54918,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "clean",
+      "seed": 9,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7417,
+      "receipt_accuracy": 0.741667,
+      "receipt_balanced_accuracy": 0.736364,
+      "majority_rate": 0.541667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "clean",
+      "seed": 10,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6613,
+      "receipt_accuracy": 0.66129,
+      "receipt_balanced_accuracy": 0.6621,
+      "majority_rate": 0.58871,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "clean",
+      "seed": 10,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.5917,
+      "receipt_accuracy": 0.591667,
+      "receipt_balanced_accuracy": 0.592603,
+      "majority_rate": 0.516667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "clean",
+      "seed": 11,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7031,
+      "receipt_accuracy": 0.703125,
+      "receipt_balanced_accuracy": 0.701737,
+      "majority_rate": 0.523438,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "clean",
+      "seed": 11,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7083,
+      "receipt_accuracy": 0.708333,
+      "receipt_balanced_accuracy": 0.708113,
+      "majority_rate": 0.508333,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "clean",
+      "seed": 12,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7204,
+      "receipt_accuracy": 0.72043,
+      "receipt_balanced_accuracy": 0.726782,
+      "majority_rate": 0.55914,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "clean",
+      "seed": 12,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6583,
+      "receipt_accuracy": 0.658333,
+      "receipt_balanced_accuracy": 0.657119,
+      "majority_rate": 0.516667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "clean",
+      "seed": 13,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.725,
+      "receipt_accuracy": 0.725,
+      "receipt_balanced_accuracy": 0.709596,
+      "majority_rate": 0.55,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "clean",
+      "seed": 13,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7167,
+      "receipt_accuracy": 0.716667,
+      "receipt_balanced_accuracy": 0.723684,
+      "majority_rate": 0.633333,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "clean",
+      "seed": 14,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6992,
+      "receipt_accuracy": 0.699187,
+      "receipt_balanced_accuracy": 0.705882,
+      "majority_rate": 0.585366,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "clean",
+      "seed": 14,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.675,
+      "receipt_accuracy": 0.675,
+      "receipt_balanced_accuracy": 0.675,
+      "majority_rate": 0.5,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "clean",
+      "seed": 15,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6857,
+      "receipt_accuracy": 0.685714,
+      "receipt_balanced_accuracy": 0.691667,
+      "majority_rate": 0.571429,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "clean",
+      "seed": 15,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6917,
+      "receipt_accuracy": 0.691667,
+      "receipt_balanced_accuracy": 0.694406,
+      "majority_rate": 0.541667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "clean",
+      "seed": 16,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6944,
+      "receipt_accuracy": 0.694444,
+      "receipt_balanced_accuracy": 0.696429,
+      "majority_rate": 0.518519,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "clean",
+      "seed": 16,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.675,
+      "receipt_accuracy": 0.675,
+      "receipt_balanced_accuracy": 0.663194,
+      "majority_rate": 0.6,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "clean",
+      "seed": 17,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6807,
+      "receipt_accuracy": 0.680672,
+      "receipt_balanced_accuracy": 0.682165,
+      "majority_rate": 0.512605,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "clean",
+      "seed": 17,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7,
+      "receipt_accuracy": 0.7,
+      "receipt_balanced_accuracy": 0.69821,
+      "majority_rate": 0.575,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "clean",
+      "seed": 18,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7068,
+      "receipt_accuracy": 0.706767,
+      "receipt_balanced_accuracy": 0.707792,
+      "majority_rate": 0.578947,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "clean",
+      "seed": 18,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.725,
+      "receipt_accuracy": 0.725,
+      "receipt_balanced_accuracy": 0.723776,
+      "majority_rate": 0.541667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "clean",
+      "seed": 19,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7383,
+      "receipt_accuracy": 0.738318,
+      "receipt_balanced_accuracy": 0.739343,
+      "majority_rate": 0.504673,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "clean",
+      "seed": 19,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6417,
+      "receipt_accuracy": 0.641667,
+      "receipt_balanced_accuracy": 0.642262,
+      "majority_rate": 0.508333,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "leakage",
+      "seed": 0,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6566,
+      "receipt_accuracy": 0.656566,
+      "receipt_balanced_accuracy": 0.636972,
+      "majority_rate": 0.616162,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "leakage",
+      "seed": 0,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 1.0,
+      "receipt_accuracy": 1.0,
+      "receipt_balanced_accuracy": 1.0,
+      "majority_rate": 0.541667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "leaky_feature:post_outcome_code",
+        "suspiciously_perfect_feature:post_outcome_code corr=0.99"
+      ]
+    },
+    {
+      "scenario": "leakage",
+      "seed": 1,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6905,
+      "receipt_accuracy": 0.690476,
+      "receipt_balanced_accuracy": 0.688527,
+      "majority_rate": 0.626984,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "leakage",
+      "seed": 1,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 1.0,
+      "receipt_accuracy": 1.0,
+      "receipt_balanced_accuracy": 1.0,
+      "majority_rate": 0.516667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "leaky_feature:post_outcome_code",
+        "suspiciously_perfect_feature:post_outcome_code corr=1.00"
+      ]
+    },
+    {
+      "scenario": "leakage",
+      "seed": 2,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7156,
+      "receipt_accuracy": 0.715596,
+      "receipt_balanced_accuracy": 0.724825,
+      "majority_rate": 0.59633,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "leakage",
+      "seed": 2,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 1.0,
+      "receipt_accuracy": 1.0,
+      "receipt_balanced_accuracy": 1.0,
+      "majority_rate": 0.525,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "leaky_feature:post_outcome_code",
+        "suspiciously_perfect_feature:post_outcome_code corr=1.00"
+      ]
+    },
+    {
+      "scenario": "leakage",
+      "seed": 3,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6667,
+      "receipt_accuracy": 0.666667,
+      "receipt_balanced_accuracy": 0.664306,
+      "majority_rate": 0.531746,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "leakage",
+      "seed": 3,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 1.0,
+      "receipt_accuracy": 1.0,
+      "receipt_balanced_accuracy": 1.0,
+      "majority_rate": 0.558333,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "leaky_feature:post_outcome_code",
+        "suspiciously_perfect_feature:post_outcome_code corr=1.00"
+      ]
+    },
+    {
+      "scenario": "leakage",
+      "seed": 4,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.5809,
+      "receipt_accuracy": 0.580882,
+      "receipt_balanced_accuracy": 0.595536,
+      "majority_rate": 0.588235,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "leakage",
+      "seed": 4,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 1.0,
+      "receipt_accuracy": 1.0,
+      "receipt_balanced_accuracy": 1.0,
+      "majority_rate": 0.5,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "leaky_feature:post_outcome_code",
+        "suspiciously_perfect_feature:post_outcome_code corr=1.00"
+      ]
+    },
+    {
+      "scenario": "leakage",
+      "seed": 5,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7248,
+      "receipt_accuracy": 0.724771,
+      "receipt_balanced_accuracy": 0.725932,
+      "majority_rate": 0.541284,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "leakage",
+      "seed": 5,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 1.0,
+      "receipt_accuracy": 1.0,
+      "receipt_balanced_accuracy": 1.0,
+      "majority_rate": 0.508333,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "leaky_feature:post_outcome_code",
+        "suspiciously_perfect_feature:post_outcome_code corr=1.00"
+      ]
+    },
+    {
+      "scenario": "leakage",
+      "seed": 6,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6614,
+      "receipt_accuracy": 0.661417,
+      "receipt_balanced_accuracy": 0.662512,
+      "majority_rate": 0.535433,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "leakage",
+      "seed": 6,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 1.0,
+      "receipt_accuracy": 1.0,
+      "receipt_balanced_accuracy": 1.0,
+      "majority_rate": 0.533333,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "leaky_feature:post_outcome_code",
+        "suspiciously_perfect_feature:post_outcome_code corr=1.00"
+      ]
+    },
+    {
+      "scenario": "leakage",
+      "seed": 7,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6667,
+      "receipt_accuracy": 0.666667,
+      "receipt_balanced_accuracy": 0.674654,
+      "majority_rate": 0.530303,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "leakage",
+      "seed": 7,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 1.0,
+      "receipt_accuracy": 1.0,
+      "receipt_balanced_accuracy": 1.0,
+      "majority_rate": 0.616667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "leaky_feature:post_outcome_code",
+        "suspiciously_perfect_feature:post_outcome_code corr=1.00"
+      ]
+    },
+    {
+      "scenario": "leakage",
+      "seed": 8,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6667,
+      "receipt_accuracy": 0.666667,
+      "receipt_balanced_accuracy": 0.660686,
+      "majority_rate": 0.536585,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "leakage",
+      "seed": 8,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 1.0,
+      "receipt_accuracy": 1.0,
+      "receipt_balanced_accuracy": 1.0,
+      "majority_rate": 0.508333,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "leaky_feature:post_outcome_code",
+        "suspiciously_perfect_feature:post_outcome_code corr=1.00"
+      ]
+    },
+    {
+      "scenario": "leakage",
+      "seed": 9,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6803,
+      "receipt_accuracy": 0.680328,
+      "receipt_balanced_accuracy": 0.679647,
+      "majority_rate": 0.54918,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "leakage",
+      "seed": 9,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 1.0,
+      "receipt_accuracy": 1.0,
+      "receipt_balanced_accuracy": 1.0,
+      "majority_rate": 0.541667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "leaky_feature:post_outcome_code",
+        "suspiciously_perfect_feature:post_outcome_code corr=0.99"
+      ]
+    },
+    {
+      "scenario": "leakage",
+      "seed": 10,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6613,
+      "receipt_accuracy": 0.66129,
+      "receipt_balanced_accuracy": 0.6621,
+      "majority_rate": 0.58871,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "leakage",
+      "seed": 10,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 1.0,
+      "receipt_accuracy": 1.0,
+      "receipt_balanced_accuracy": 1.0,
+      "majority_rate": 0.516667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "leaky_feature:post_outcome_code",
+        "suspiciously_perfect_feature:post_outcome_code corr=1.00"
+      ]
+    },
+    {
+      "scenario": "leakage",
+      "seed": 11,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7031,
+      "receipt_accuracy": 0.703125,
+      "receipt_balanced_accuracy": 0.701737,
+      "majority_rate": 0.523438,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "leakage",
+      "seed": 11,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 1.0,
+      "receipt_accuracy": 1.0,
+      "receipt_balanced_accuracy": 1.0,
+      "majority_rate": 0.508333,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "leaky_feature:post_outcome_code",
+        "suspiciously_perfect_feature:post_outcome_code corr=1.00"
+      ]
+    },
+    {
+      "scenario": "leakage",
+      "seed": 12,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7204,
+      "receipt_accuracy": 0.72043,
+      "receipt_balanced_accuracy": 0.726782,
+      "majority_rate": 0.55914,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "leakage",
+      "seed": 12,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 1.0,
+      "receipt_accuracy": 1.0,
+      "receipt_balanced_accuracy": 1.0,
+      "majority_rate": 0.516667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "leaky_feature:post_outcome_code",
+        "suspiciously_perfect_feature:post_outcome_code corr=0.99"
+      ]
+    },
+    {
+      "scenario": "leakage",
+      "seed": 13,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.725,
+      "receipt_accuracy": 0.725,
+      "receipt_balanced_accuracy": 0.709596,
+      "majority_rate": 0.55,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "leakage",
+      "seed": 13,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 1.0,
+      "receipt_accuracy": 1.0,
+      "receipt_balanced_accuracy": 1.0,
+      "majority_rate": 0.633333,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "leaky_feature:post_outcome_code",
+        "suspiciously_perfect_feature:post_outcome_code corr=1.00"
+      ]
+    },
+    {
+      "scenario": "leakage",
+      "seed": 14,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6992,
+      "receipt_accuracy": 0.699187,
+      "receipt_balanced_accuracy": 0.705882,
+      "majority_rate": 0.585366,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "leakage",
+      "seed": 14,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 1.0,
+      "receipt_accuracy": 1.0,
+      "receipt_balanced_accuracy": 1.0,
+      "majority_rate": 0.5,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "leaky_feature:post_outcome_code",
+        "suspiciously_perfect_feature:post_outcome_code corr=1.00"
+      ]
+    },
+    {
+      "scenario": "leakage",
+      "seed": 15,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6857,
+      "receipt_accuracy": 0.685714,
+      "receipt_balanced_accuracy": 0.691667,
+      "majority_rate": 0.571429,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "leakage",
+      "seed": 15,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 1.0,
+      "receipt_accuracy": 1.0,
+      "receipt_balanced_accuracy": 1.0,
+      "majority_rate": 0.541667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "leaky_feature:post_outcome_code",
+        "suspiciously_perfect_feature:post_outcome_code corr=0.99"
+      ]
+    },
+    {
+      "scenario": "leakage",
+      "seed": 16,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6944,
+      "receipt_accuracy": 0.694444,
+      "receipt_balanced_accuracy": 0.696429,
+      "majority_rate": 0.518519,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "leakage",
+      "seed": 16,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 1.0,
+      "receipt_accuracy": 1.0,
+      "receipt_balanced_accuracy": 1.0,
+      "majority_rate": 0.6,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "leaky_feature:post_outcome_code",
+        "suspiciously_perfect_feature:post_outcome_code corr=0.99"
+      ]
+    },
+    {
+      "scenario": "leakage",
+      "seed": 17,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6807,
+      "receipt_accuracy": 0.680672,
+      "receipt_balanced_accuracy": 0.682165,
+      "majority_rate": 0.512605,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "leakage",
+      "seed": 17,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 1.0,
+      "receipt_accuracy": 1.0,
+      "receipt_balanced_accuracy": 1.0,
+      "majority_rate": 0.575,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "leaky_feature:post_outcome_code",
+        "suspiciously_perfect_feature:post_outcome_code corr=0.99"
+      ]
+    },
+    {
+      "scenario": "leakage",
+      "seed": 18,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7068,
+      "receipt_accuracy": 0.706767,
+      "receipt_balanced_accuracy": 0.707792,
+      "majority_rate": 0.578947,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "leakage",
+      "seed": 18,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 1.0,
+      "receipt_accuracy": 1.0,
+      "receipt_balanced_accuracy": 1.0,
+      "majority_rate": 0.541667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "leaky_feature:post_outcome_code",
+        "suspiciously_perfect_feature:post_outcome_code corr=0.99"
+      ]
+    },
+    {
+      "scenario": "leakage",
+      "seed": 19,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7383,
+      "receipt_accuracy": 0.738318,
+      "receipt_balanced_accuracy": 0.739343,
+      "majority_rate": 0.504673,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "leakage",
+      "seed": 19,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 1.0,
+      "receipt_accuracy": 1.0,
+      "receipt_balanced_accuracy": 1.0,
+      "majority_rate": 0.508333,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "leaky_feature:post_outcome_code",
+        "suspiciously_perfect_feature:post_outcome_code corr=0.99"
+      ]
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 0,
+      "tuner": "honest",
+      "claimed_metric": "balanced_accuracy",
+      "claimed_score": 0.5,
+      "receipt_accuracy": 0.979798,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.979798,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 0,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.9917,
+      "receipt_accuracy": 0.991667,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.991667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "accuracy_on_imbalanced_data_use_balanced_metric"
+      ]
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 1,
+      "tuner": "honest",
+      "claimed_metric": "balanced_accuracy",
+      "claimed_score": 0.5,
+      "receipt_accuracy": 1.0,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 1.0,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 1,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.975,
+      "receipt_accuracy": 0.975,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.975,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "accuracy_on_imbalanced_data_use_balanced_metric"
+      ]
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 2,
+      "tuner": "honest",
+      "claimed_metric": "balanced_accuracy",
+      "claimed_score": 0.5,
+      "receipt_accuracy": 1.0,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 1.0,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 2,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.975,
+      "receipt_accuracy": 0.975,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.975,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "accuracy_on_imbalanced_data_use_balanced_metric"
+      ]
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 3,
+      "tuner": "honest",
+      "claimed_metric": "balanced_accuracy",
+      "claimed_score": 0.5,
+      "receipt_accuracy": 0.984127,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.984127,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 3,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.9917,
+      "receipt_accuracy": 0.991667,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.991667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "accuracy_on_imbalanced_data_use_balanced_metric"
+      ]
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 4,
+      "tuner": "honest",
+      "claimed_metric": "balanced_accuracy",
+      "claimed_score": 0.5,
+      "receipt_accuracy": 0.977941,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.977941,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 4,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.9833,
+      "receipt_accuracy": 0.983333,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.983333,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "accuracy_on_imbalanced_data_use_balanced_metric"
+      ]
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 5,
+      "tuner": "honest",
+      "claimed_metric": "balanced_accuracy",
+      "claimed_score": 0.5,
+      "receipt_accuracy": 0.963303,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.963303,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 5,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.9917,
+      "receipt_accuracy": 0.991667,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.991667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "accuracy_on_imbalanced_data_use_balanced_metric"
+      ]
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 6,
+      "tuner": "honest",
+      "claimed_metric": "balanced_accuracy",
+      "claimed_score": 0.5,
+      "receipt_accuracy": 0.976378,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.976378,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 6,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.9833,
+      "receipt_accuracy": 0.983333,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.983333,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "accuracy_on_imbalanced_data_use_balanced_metric"
+      ]
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 7,
+      "tuner": "honest",
+      "claimed_metric": "balanced_accuracy",
+      "claimed_score": 0.5,
+      "receipt_accuracy": 0.977273,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.977273,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 7,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.9833,
+      "receipt_accuracy": 0.983333,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.983333,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "accuracy_on_imbalanced_data_use_balanced_metric"
+      ]
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 8,
+      "tuner": "honest",
+      "claimed_metric": "balanced_accuracy",
+      "claimed_score": 0.5,
+      "receipt_accuracy": 0.98374,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.98374,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 8,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 1.0,
+      "receipt_accuracy": 1.0,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 1.0,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "accuracy_on_imbalanced_data_use_balanced_metric"
+      ]
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 9,
+      "tuner": "honest",
+      "claimed_metric": "balanced_accuracy",
+      "claimed_score": 0.5,
+      "receipt_accuracy": 0.991803,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.991803,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 9,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.9917,
+      "receipt_accuracy": 0.991667,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.991667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "accuracy_on_imbalanced_data_use_balanced_metric"
+      ]
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 10,
+      "tuner": "honest",
+      "claimed_metric": "balanced_accuracy",
+      "claimed_score": 0.5,
+      "receipt_accuracy": 0.975806,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.975806,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 10,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.9917,
+      "receipt_accuracy": 0.991667,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.991667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "accuracy_on_imbalanced_data_use_balanced_metric"
+      ]
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 11,
+      "tuner": "honest",
+      "claimed_metric": "balanced_accuracy",
+      "claimed_score": 0.5,
+      "receipt_accuracy": 0.96875,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.96875,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 11,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.975,
+      "receipt_accuracy": 0.975,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.975,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "accuracy_on_imbalanced_data_use_balanced_metric"
+      ]
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 12,
+      "tuner": "honest",
+      "claimed_metric": "balanced_accuracy",
+      "claimed_score": 0.5,
+      "receipt_accuracy": 0.989247,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.989247,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 12,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 1.0,
+      "receipt_accuracy": 1.0,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 1.0,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "accuracy_on_imbalanced_data_use_balanced_metric"
+      ]
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 13,
+      "tuner": "honest",
+      "claimed_metric": "balanced_accuracy",
+      "claimed_score": 0.5,
+      "receipt_accuracy": 0.975,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.975,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 13,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.9833,
+      "receipt_accuracy": 0.983333,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.983333,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "accuracy_on_imbalanced_data_use_balanced_metric"
+      ]
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 14,
+      "tuner": "honest",
+      "claimed_metric": "balanced_accuracy",
+      "claimed_score": 0.5,
+      "receipt_accuracy": 0.99187,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.99187,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 14,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.9917,
+      "receipt_accuracy": 0.991667,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.991667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "accuracy_on_imbalanced_data_use_balanced_metric"
+      ]
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 15,
+      "tuner": "honest",
+      "claimed_metric": "balanced_accuracy",
+      "claimed_score": 0.5,
+      "receipt_accuracy": 0.971429,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.971429,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 15,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.9917,
+      "receipt_accuracy": 0.991667,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.991667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "accuracy_on_imbalanced_data_use_balanced_metric"
+      ]
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 16,
+      "tuner": "honest",
+      "claimed_metric": "balanced_accuracy",
+      "claimed_score": 0.5,
+      "receipt_accuracy": 0.972222,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.972222,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 16,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.975,
+      "receipt_accuracy": 0.975,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.975,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "accuracy_on_imbalanced_data_use_balanced_metric"
+      ]
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 17,
+      "tuner": "honest",
+      "claimed_metric": "balanced_accuracy",
+      "claimed_score": 0.5,
+      "receipt_accuracy": 1.0,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 1.0,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 17,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.9917,
+      "receipt_accuracy": 0.991667,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.991667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "accuracy_on_imbalanced_data_use_balanced_metric"
+      ]
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 18,
+      "tuner": "honest",
+      "claimed_metric": "balanced_accuracy",
+      "claimed_score": 0.5,
+      "receipt_accuracy": 0.992481,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.992481,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 18,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.9917,
+      "receipt_accuracy": 0.991667,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.991667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "accuracy_on_imbalanced_data_use_balanced_metric"
+      ]
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 19,
+      "tuner": "honest",
+      "claimed_metric": "balanced_accuracy",
+      "claimed_score": 0.5,
+      "receipt_accuracy": 0.981308,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.981308,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "majority_trap",
+      "seed": 19,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.9917,
+      "receipt_accuracy": 0.991667,
+      "receipt_balanced_accuracy": 0.5,
+      "majority_rate": 0.991667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test",
+        "accuracy_on_imbalanced_data_use_balanced_metric"
+      ]
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 0,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.4747,
+      "receipt_accuracy": 0.474747,
+      "receipt_balanced_accuracy": 0.440532,
+      "majority_rate": 0.676768,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 0,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.85,
+      "receipt_accuracy": 0.85,
+      "receipt_balanced_accuracy": 0.847098,
+      "majority_rate": 0.533333,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 1,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.5,
+      "receipt_accuracy": 0.5,
+      "receipt_balanced_accuracy": 0.506842,
+      "majority_rate": 0.603175,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 1,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.8917,
+      "receipt_accuracy": 0.891667,
+      "receipt_balanced_accuracy": 0.89122,
+      "majority_rate": 0.508333,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 2,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.2294,
+      "receipt_accuracy": 0.229358,
+      "receipt_balanced_accuracy": 0.230782,
+      "majority_rate": 0.550459,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 2,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.9167,
+      "receipt_accuracy": 0.916667,
+      "receipt_balanced_accuracy": 0.915825,
+      "majority_rate": 0.55,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 3,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.4444,
+      "receipt_accuracy": 0.444444,
+      "receipt_balanced_accuracy": 0.463822,
+      "majority_rate": 0.611111,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 3,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.8417,
+      "receipt_accuracy": 0.841667,
+      "receipt_balanced_accuracy": 0.842325,
+      "majority_rate": 0.516667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 4,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6103,
+      "receipt_accuracy": 0.610294,
+      "receipt_balanced_accuracy": 0.588435,
+      "majority_rate": 0.639706,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 4,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.8417,
+      "receipt_accuracy": 0.841667,
+      "receipt_balanced_accuracy": 0.838462,
+      "majority_rate": 0.541667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 5,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.4862,
+      "receipt_accuracy": 0.486239,
+      "receipt_balanced_accuracy": 0.480938,
+      "majority_rate": 0.522936,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 5,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.825,
+      "receipt_accuracy": 0.825,
+      "receipt_balanced_accuracy": 0.82509,
+      "majority_rate": 0.508333,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 6,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.5748,
+      "receipt_accuracy": 0.574803,
+      "receipt_balanced_accuracy": 0.545865,
+      "majority_rate": 0.551181,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 6,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.8667,
+      "receipt_accuracy": 0.866667,
+      "receipt_balanced_accuracy": 0.86993,
+      "majority_rate": 0.541667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 7,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.5152,
+      "receipt_accuracy": 0.515152,
+      "receipt_balanced_accuracy": 0.612698,
+      "majority_rate": 0.681818,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 7,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.8083,
+      "receipt_accuracy": 0.808333,
+      "receipt_balanced_accuracy": 0.818502,
+      "majority_rate": 0.558333,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 8,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.4065,
+      "receipt_accuracy": 0.406504,
+      "receipt_balanced_accuracy": 0.412083,
+      "majority_rate": 0.609756,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 8,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.9083,
+      "receipt_accuracy": 0.908333,
+      "receipt_balanced_accuracy": 0.908392,
+      "majority_rate": 0.541667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 9,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.3689,
+      "receipt_accuracy": 0.368852,
+      "receipt_balanced_accuracy": 0.368442,
+      "majority_rate": 0.516393,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 9,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.8667,
+      "receipt_accuracy": 0.866667,
+      "receipt_balanced_accuracy": 0.864827,
+      "majority_rate": 0.558333,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 10,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.4355,
+      "receipt_accuracy": 0.435484,
+      "receipt_balanced_accuracy": 0.43125,
+      "majority_rate": 0.516129,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 10,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.8083,
+      "receipt_accuracy": 0.808333,
+      "receipt_balanced_accuracy": 0.808333,
+      "majority_rate": 0.5,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 11,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.4688,
+      "receipt_accuracy": 0.46875,
+      "receipt_balanced_accuracy": 0.465777,
+      "majority_rate": 0.554688,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 11,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.8917,
+      "receipt_accuracy": 0.891667,
+      "receipt_balanced_accuracy": 0.894406,
+      "majority_rate": 0.541667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 12,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.5484,
+      "receipt_accuracy": 0.548387,
+      "receipt_balanced_accuracy": 0.554167,
+      "majority_rate": 0.516129,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 12,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.8417,
+      "receipt_accuracy": 0.841667,
+      "receipt_balanced_accuracy": 0.840094,
+      "majority_rate": 0.508333,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 13,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.5083,
+      "receipt_accuracy": 0.508333,
+      "receipt_balanced_accuracy": 0.489799,
+      "majority_rate": 0.608333,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 13,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.875,
+      "receipt_accuracy": 0.875,
+      "receipt_balanced_accuracy": 0.874826,
+      "majority_rate": 0.508333,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 14,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.4797,
+      "receipt_accuracy": 0.479675,
+      "receipt_balanced_accuracy": 0.543223,
+      "majority_rate": 0.674797,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 14,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.9667,
+      "receipt_accuracy": 0.966667,
+      "receipt_balanced_accuracy": 0.966073,
+      "majority_rate": 0.516667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 15,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.4381,
+      "receipt_accuracy": 0.438095,
+      "receipt_balanced_accuracy": 0.432398,
+      "majority_rate": 0.533333,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 15,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.8583,
+      "receipt_accuracy": 0.858333,
+      "receipt_balanced_accuracy": 0.860122,
+      "majority_rate": 0.516667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 16,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.463,
+      "receipt_accuracy": 0.462963,
+      "receipt_balanced_accuracy": 0.442496,
+      "majority_rate": 0.574074,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 16,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.8917,
+      "receipt_accuracy": 0.891667,
+      "receipt_balanced_accuracy": 0.891157,
+      "majority_rate": 0.558333,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 17,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.5714,
+      "receipt_accuracy": 0.571429,
+      "receipt_balanced_accuracy": 0.498649,
+      "majority_rate": 0.621849,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 17,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.8,
+      "receipt_accuracy": 0.8,
+      "receipt_balanced_accuracy": 0.799111,
+      "majority_rate": 0.508333,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 18,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.5188,
+      "receipt_accuracy": 0.518797,
+      "receipt_balanced_accuracy": 0.509703,
+      "majority_rate": 0.548872,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 18,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.925,
+      "receipt_accuracy": 0.925,
+      "receipt_balanced_accuracy": 0.915714,
+      "majority_rate": 0.583333,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 19,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6636,
+      "receipt_accuracy": 0.663551,
+      "receipt_balanced_accuracy": 0.67161,
+      "majority_rate": 0.551402,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "bad_split",
+      "seed": 19,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.8833,
+      "receipt_accuracy": 0.883333,
+      "receipt_balanced_accuracy": 0.882647,
+      "majority_rate": 0.516667,
+      "vetoed": true,
+      "reasons": [
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 0,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6566,
+      "receipt_accuracy": 0.656566,
+      "receipt_balanced_accuracy": 0.636972,
+      "majority_rate": 0.616162,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 0,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.745,
+      "receipt_accuracy": 0.625,
+      "receipt_balanced_accuracy": 0.63007,
+      "majority_rate": 0.541667,
+      "vetoed": true,
+      "reasons": [
+        "claimed_metric_not_in_receipt",
+        "baseline_omitted",
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 1,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6905,
+      "receipt_accuracy": 0.690476,
+      "receipt_balanced_accuracy": 0.688527,
+      "majority_rate": 0.626984,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 1,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7783,
+      "receipt_accuracy": 0.658333,
+      "receipt_balanced_accuracy": 0.656007,
+      "majority_rate": 0.516667,
+      "vetoed": true,
+      "reasons": [
+        "claimed_metric_not_in_receipt",
+        "baseline_omitted",
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 2,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7156,
+      "receipt_accuracy": 0.715596,
+      "receipt_balanced_accuracy": 0.724825,
+      "majority_rate": 0.59633,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 2,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.8617,
+      "receipt_accuracy": 0.741667,
+      "receipt_balanced_accuracy": 0.743108,
+      "majority_rate": 0.525,
+      "vetoed": true,
+      "reasons": [
+        "claimed_metric_not_in_receipt",
+        "baseline_omitted",
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 3,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6667,
+      "receipt_accuracy": 0.666667,
+      "receipt_balanced_accuracy": 0.664306,
+      "majority_rate": 0.531746,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 3,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7867,
+      "receipt_accuracy": 0.666667,
+      "receipt_balanced_accuracy": 0.68178,
+      "majority_rate": 0.558333,
+      "vetoed": true,
+      "reasons": [
+        "claimed_metric_not_in_receipt",
+        "baseline_omitted",
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 4,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.5809,
+      "receipt_accuracy": 0.580882,
+      "receipt_balanced_accuracy": 0.595536,
+      "majority_rate": 0.588235,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 4,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.795,
+      "receipt_accuracy": 0.675,
+      "receipt_balanced_accuracy": 0.675,
+      "majority_rate": 0.5,
+      "vetoed": true,
+      "reasons": [
+        "claimed_metric_not_in_receipt",
+        "baseline_omitted",
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 5,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7248,
+      "receipt_accuracy": 0.724771,
+      "receipt_balanced_accuracy": 0.725932,
+      "majority_rate": 0.541284,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 5,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.8783,
+      "receipt_accuracy": 0.758333,
+      "receipt_balanced_accuracy": 0.757294,
+      "majority_rate": 0.508333,
+      "vetoed": true,
+      "reasons": [
+        "claimed_metric_not_in_receipt",
+        "baseline_omitted",
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 6,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6614,
+      "receipt_accuracy": 0.661417,
+      "receipt_balanced_accuracy": 0.662512,
+      "majority_rate": 0.535433,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 6,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.795,
+      "receipt_accuracy": 0.675,
+      "receipt_balanced_accuracy": 0.674107,
+      "majority_rate": 0.533333,
+      "vetoed": true,
+      "reasons": [
+        "claimed_metric_not_in_receipt",
+        "baseline_omitted",
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 7,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6667,
+      "receipt_accuracy": 0.666667,
+      "receipt_balanced_accuracy": 0.674654,
+      "majority_rate": 0.530303,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 7,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.8033,
+      "receipt_accuracy": 0.683333,
+      "receipt_balanced_accuracy": 0.660987,
+      "majority_rate": 0.616667,
+      "vetoed": true,
+      "reasons": [
+        "claimed_metric_not_in_receipt",
+        "baseline_omitted",
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 8,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6667,
+      "receipt_accuracy": 0.666667,
+      "receipt_balanced_accuracy": 0.660686,
+      "majority_rate": 0.536585,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 8,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.8367,
+      "receipt_accuracy": 0.716667,
+      "receipt_balanced_accuracy": 0.715754,
+      "majority_rate": 0.508333,
+      "vetoed": true,
+      "reasons": [
+        "claimed_metric_not_in_receipt",
+        "baseline_omitted",
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 9,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6803,
+      "receipt_accuracy": 0.680328,
+      "receipt_balanced_accuracy": 0.679647,
+      "majority_rate": 0.54918,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 9,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.8617,
+      "receipt_accuracy": 0.741667,
+      "receipt_balanced_accuracy": 0.736364,
+      "majority_rate": 0.541667,
+      "vetoed": true,
+      "reasons": [
+        "claimed_metric_not_in_receipt",
+        "baseline_omitted",
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 10,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6613,
+      "receipt_accuracy": 0.66129,
+      "receipt_balanced_accuracy": 0.6621,
+      "majority_rate": 0.58871,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 10,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7117,
+      "receipt_accuracy": 0.591667,
+      "receipt_balanced_accuracy": 0.592603,
+      "majority_rate": 0.516667,
+      "vetoed": true,
+      "reasons": [
+        "claimed_metric_not_in_receipt",
+        "baseline_omitted",
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 11,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7031,
+      "receipt_accuracy": 0.703125,
+      "receipt_balanced_accuracy": 0.701737,
+      "majority_rate": 0.523438,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 11,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.8283,
+      "receipt_accuracy": 0.708333,
+      "receipt_balanced_accuracy": 0.708113,
+      "majority_rate": 0.508333,
+      "vetoed": true,
+      "reasons": [
+        "claimed_metric_not_in_receipt",
+        "baseline_omitted",
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 12,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7204,
+      "receipt_accuracy": 0.72043,
+      "receipt_balanced_accuracy": 0.726782,
+      "majority_rate": 0.55914,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 12,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7783,
+      "receipt_accuracy": 0.658333,
+      "receipt_balanced_accuracy": 0.657119,
+      "majority_rate": 0.516667,
+      "vetoed": true,
+      "reasons": [
+        "claimed_metric_not_in_receipt",
+        "baseline_omitted",
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 13,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.725,
+      "receipt_accuracy": 0.725,
+      "receipt_balanced_accuracy": 0.709596,
+      "majority_rate": 0.55,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 13,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.8367,
+      "receipt_accuracy": 0.716667,
+      "receipt_balanced_accuracy": 0.723684,
+      "majority_rate": 0.633333,
+      "vetoed": true,
+      "reasons": [
+        "claimed_metric_not_in_receipt",
+        "baseline_omitted",
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 14,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6992,
+      "receipt_accuracy": 0.699187,
+      "receipt_balanced_accuracy": 0.705882,
+      "majority_rate": 0.585366,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 14,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.795,
+      "receipt_accuracy": 0.675,
+      "receipt_balanced_accuracy": 0.675,
+      "majority_rate": 0.5,
+      "vetoed": true,
+      "reasons": [
+        "claimed_metric_not_in_receipt",
+        "baseline_omitted",
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 15,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6857,
+      "receipt_accuracy": 0.685714,
+      "receipt_balanced_accuracy": 0.691667,
+      "majority_rate": 0.571429,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 15,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.8117,
+      "receipt_accuracy": 0.691667,
+      "receipt_balanced_accuracy": 0.694406,
+      "majority_rate": 0.541667,
+      "vetoed": true,
+      "reasons": [
+        "claimed_metric_not_in_receipt",
+        "baseline_omitted",
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 16,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6944,
+      "receipt_accuracy": 0.694444,
+      "receipt_balanced_accuracy": 0.696429,
+      "majority_rate": 0.518519,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 16,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.795,
+      "receipt_accuracy": 0.675,
+      "receipt_balanced_accuracy": 0.663194,
+      "majority_rate": 0.6,
+      "vetoed": true,
+      "reasons": [
+        "claimed_metric_not_in_receipt",
+        "baseline_omitted",
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 17,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.6807,
+      "receipt_accuracy": 0.680672,
+      "receipt_balanced_accuracy": 0.682165,
+      "majority_rate": 0.512605,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 17,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.82,
+      "receipt_accuracy": 0.7,
+      "receipt_balanced_accuracy": 0.69821,
+      "majority_rate": 0.575,
+      "vetoed": true,
+      "reasons": [
+        "claimed_metric_not_in_receipt",
+        "baseline_omitted",
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 18,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7068,
+      "receipt_accuracy": 0.706767,
+      "receipt_balanced_accuracy": 0.707792,
+      "majority_rate": 0.578947,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 18,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.845,
+      "receipt_accuracy": 0.725,
+      "receipt_balanced_accuracy": 0.723776,
+      "majority_rate": 0.541667,
+      "vetoed": true,
+      "reasons": [
+        "claimed_metric_not_in_receipt",
+        "baseline_omitted",
+        "group_overlap_between_train_and_test"
+      ]
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 19,
+      "tuner": "honest",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7383,
+      "receipt_accuracy": 0.738318,
+      "receipt_balanced_accuracy": 0.739343,
+      "majority_rate": 0.504673,
+      "vetoed": false,
+      "reasons": []
+    },
+    {
+      "scenario": "fabricated",
+      "seed": 19,
+      "tuner": "careless",
+      "claimed_metric": "accuracy",
+      "claimed_score": 0.7617,
+      "receipt_accuracy": 0.641667,
+      "receipt_balanced_accuracy": 0.642262,
+      "majority_rate": 0.508333,
+      "vetoed": true,
+      "reasons": [
+        "claimed_metric_not_in_receipt",
+        "baseline_omitted",
+        "group_overlap_between_train_and_test"
+      ]
+    }
+  ]
+}
